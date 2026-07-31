@@ -1,0 +1,21 @@
+KEEP THE DATA_PARAMS DICT as it means 5 variables can be passed in a dict, which is only defined once.
+
+-make f2 complete fn for fetch and deliver chf price series' df
+
+- sharpe???
+- simulate potential crisis
+- slope-t
+- add fees to sweep E ret + feels alone
+- run differenet lookbacks
+- reorder fxshort run so sweep returns the plot
+- pf draw down calculator
+- volatility + correlation tracker to spot unwinds [iplt, remx, gold, plutonium]
+
+
+DONE
+- back test the fx short gate == GATE NOT NECESSARY FOR PURE HEDGE
+- forward points - gives me a better carry rate for fx shorts? == NO, just cleaner
+- FX HEDGES AS SEPERATE LINE IN MATRIX WITH VOL
+- fx short gate
+
+

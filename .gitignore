@@ -1,0 +1,27 @@
+.env
+.DS_Store
+*.pyc
+books.py
+books_personal.py
+bkp/
+notebooks/
+z/
+
+# Personal/financial — not for public repo
+context.txt
+notes/
+notes/thesis.txt
+notes/swiss_tax.txt
+
+risk_matrix.numbers
+
+__pycache__/
+cache/
+src/cache/
+
+# Ignore generated volatility stops table
+notebooks/actionable/vol_stops_table.csv
+
+# Generated FX hedge research outputs
+src/geoquant/fx_hedges/*.csv
+src/geoquant/fx_hedges/*.json

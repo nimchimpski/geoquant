@@ -1,0 +1,62 @@
+PITHY TRADING WISDOM
+====================
+
+ON ENTRY
+--------
+Being uninvested for a week costs almost nothing. Entering on a weak signal costs potentially a lot.
+Mid-channel is no-man's land. Top = fade. Bottom = buy. Middle = walk away.
+One morning's move is not a signal. Wait for the close.
+Low volume on a drift down is not accumulation. It's just silence.
+
+ON EXITS
+--------
+Close below stop = market-on-open tomorrow. No second-guessing.
+Intraday wicks are noise. The close is the truth.
+Big red volume bars after a peak = the smart money is leaving. Believe them.
+A stop trigger on low volume is probably a hunt. Hold.
+
+ON HOLDING
+----------
+The thesis is not broken just because the price went down.
+A base tested 4-5 times with declining volume is being built, not broken.
+Q1 results fine, full year confirmed = the business is fine. The price is the market's problem, not yours.
+Fundsmith leaving is a signal. It is not a certainty.
+
+ON RUNNING WINNERS
+------------------
+The edge is not in the signal. It's in not blinking.
+Let the ATR stop do its job. Your job is to leave it alone.
+The trend is your friend until the ratchet says otherwise.
+
+ON DIVERSIFICATION
+------------------
+The listing currency is not the risk. The underlying currency is.
+Hedging costs 100% of the time. The drift costs some of the time.
+The rebalancing premium is mathematical, not optional.
+
+ON COMPLEXITY
+-------------
+If you can't see the regime with your eyes, it isn't there.
+The algorithm that outperforms the human eye on chart reading hasn't been built yet.
+Adding complexity to a trend signal doesn't improve it. It just feels like it should.
+
+ON RISK
+-------
+No live stop orders. Stop hunting is real. You are not the only one who can see your order.
+The gap-down open after a confirming close almost always continues. Trust it.
+Don't buy the lagger expecting it to catch the leader. Spread reversion doesn't work in trending themes.
+When a position stops out, look sideways — the theme may be rotating, not dying.
+The new leader in a theme is a buy. The old lagger playing catch-up is not.
+
+ON CORE POSITIONS
+-----------------
+Entry discipline is for tacticals. For cores, the only decision that matters is whether you own them at all.
+The entry filter that kept you uninvested through the trend is not discipline. It's cost.
+The satellite book is where you express views. The core book is where you shut up and hold.
+
+ON PROCESS
+----------
+Rules set when calm. Executed mechanically under stress. Revised in the post-mortem — also when calm. Never touched during the heat of the trade.
+Static rules become obsolete. Revise on a schedule — not triggered by a loss. Loss-triggered rule revision is the amygdala disguising itself as process improvement.
+The aviation model: checklists followed mechanically under pressure; procedures revised in the debrief room, never in the cockpit during the problem.
+The hardest distinction: "I've identified a genuine flaw in my rule" vs "I don't want to take this loss." They feel identical from the inside. Which is why the rule is: if you're in a live position, you don't get to change the rules. Full stop.

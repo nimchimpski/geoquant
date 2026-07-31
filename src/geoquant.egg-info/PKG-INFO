@@ -1,0 +1,16 @@
+Metadata-Version: 2.1
+Name: geoquant
+Version: 0.1.0
+Summary: Risk management and portfolio analytics for multi-currency portfolios.
+Author: Your Name
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.8
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: matplotlib
+Requires-Dist: seaborn
+Requires-Dist: requests
+Requires-Dist: python-dotenv
+Requires-Dist: PyYAML

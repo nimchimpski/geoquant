@@ -1,0 +1,23 @@
+
+# URLs are built inside data_io/url_builder function, using the data source param.
+
+
+START : '2024-06-01'  # analysis window start — returned data is filtered to this date
+CACHE_HORIZON : '2010-01-01'  # earliest date to fetch when building c6che for a new ticker
+# END :  '2026-06-02' 
+END :   # global end date for all fetches, default to today if not set
+DEBUG : True
+
+# DATASOURCE : 'eodhd'
+DATASOURCE : 'ibkr'
+
+# FETCH_POLICY : 'cache_only'       
+FETCH_POLICY : 'refresh_if_stale'
+MAX_AGE : 24
+
+# IBKR / ib_insync connection (only used when DATASOURCE = 'ibkr')
+# IBKR Desktop live=7496, IBKR Desktop paper=7497
+# IB Gateway live=4001,   IB Gateway paper=4002
+IBKR_HOST      : '127.0.0.1'
+IBKR_PORT      : 7496   # IBKR Desktop live (IBKR Desktop paper=7497, IB Gateway live=4001, Gateway paper=4002)
+IBKR_CLIENT_ID : 10
